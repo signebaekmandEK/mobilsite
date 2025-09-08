@@ -1,0 +1,128 @@
+/*************** Reset *********************/
+* {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************************ web fonts ********************/
+@font-face {
+  font-family: "clearsanslight";
+  src: url(webfontkit-20250904-123534/clearsanslight-poxo-webfont.woff2)
+      format("woff2"),
+    url(webfontkit-20250904-123534/clearsanslight-poxo-webfont.woff)
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+  font-weight: 200;
+  font-style: normal;
+}
+
+/*********** Forside *******************/
+
+nav {
+  font-family: "clearsanslight";
+  font-size: 20px;
+  font-weight: 400;
+  color: rgba(156, 159, 153, 0);
+  background-color: #d1e9f5;
+}
+
+h1 {
+  margin: 5vw 0 0 1vw;
+  font-family: "clearsanslight";
+  font-size: 40px;
+  font-style: normal;
+  color: #4b4453;
+  text-align: left;
+  font-weight: 900;
+}
+
+h2 {
+  margin: 0 0 2vw 1vw;
+  font-family: "noto sans";
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 400;
+  color: #4b4453;
+  background-color: #d1e9f5;
+}
+
+p {
+  text-wrap: pretty;
+  font-family: "noto sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 200;
+  color: black;
+  letter-spacing: 0.02rem;
+  margin-bottom: 20px;
+}
+
+a {
+  margin: 0 0 0 1vw;
+  padding: 0.5rem;
+  font-family: "noto sans";
+  font-size: 15px;
+}
+
+dl {
+  margin: auto;
+  background-color: #b3cad6;
+  font-family: "noto sans";
+  font-size: 16px;
+  font-style: normal;
+  color: #4b4453;
+}
+
+dt {
+  margin: auto;
+  padding: 0.5rem;
+  background-color: #da9ba0;
+}
+dd {
+  margin: auto;
+  padding: 2rem;
+  background-color: white;
+}
+
+dd {
+  margin-bottom: 2.5rem;
+  margin-top: 0rem;
+  line-height: 0.2rem;
+}
+
+img {
+  margin: 5vw 5vw 5vw 0vw;
+  padding: 3rem;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************komponenter*******************/
+h5 {
+  margin: auto;
+  padding: 0.5rem;
+}
+
+h5 {
+  margin: 0 0 2vw 1vw;
+  font-family: "noto sans";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  color: #4b4453;
+  background-color: #b3cad6;
+}
